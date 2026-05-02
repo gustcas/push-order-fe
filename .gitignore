@@ -1,7 +1,6 @@
 # See https://help.github.com/ignore-files/ for more about ignoring files.
 
 .sass-cache
-.vscode
 
 # dependencies
 /node_modules
@@ -17,7 +16,6 @@ package-lock.json
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -28,3 +26,7 @@ yarn-error.log*
 
 layout.css
 pages.css
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
